@@ -1114,7 +1114,8 @@ Planned improvements for future iterations of this project:
 
 ## 👤 Author
 
-*(Add your name, role, and links — e.g., GitHub, LinkedIn, portfolio.)*
+Parth Nalwaya
+
 
 ---
 
